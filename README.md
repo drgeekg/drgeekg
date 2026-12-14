@@ -7,70 +7,95 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/rganesh13"><img src="https://img.shields.io/badge/LinkedIn-rganesh13-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://portfolio-kappa-flax-34.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:ganesh.rare@gmail.com"><img src="https://img.shields.io/badge/Email-ganesh.rare%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://linkedin.com/in/rganesh13"><img src="https://img.shields.io/badge/LinkedIn-rganesh13-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://doi.org/10.1109/ICDSBS69077.2026.11634774"><img src="https://img.shields.io/badge/IEEE_Xplore-2_Papers-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore"></a>
+  <a href="mailto:ganesh.rare@gmail.com"><img src="https://img.shields.io/badge/Email-ganesh.rare%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-Final-year M.Tech (Integrated) CSE (Data Science) student at **SRM University** (`8.98/10`) and pursuing a **BS in Data Science and Applications at IIT Madras**. Previously built production AI tooling across internships at **SISA Information Security**, **Intel Corporation**, and **Indian Oil Corporation Limited**. Two peer-reviewed **IEEE Xplore** papers presented at **ICDSBS 2026 (NUS Singapore)**.
-
-> [!NOTE]
-> **Availability:** Graduating July 2027. Open to 6-month Jan–Jul 2027 internships (converting to full-time) and 2027 new-grad roles in AI/GenAI Engineering, Agentic Systems, Applied Research, Forward-Deployed Engineering, or Backend/SWE.
-
----
-
-### What I Work On
-
-- **Production LLM & RAG Infrastructure:** High-throughput serving with `vLLM`, async `FastAPI` services, `Redis` layered caching, `Elasticsearch`, `FAISS`, and `ChromaDB`.
-- **Autonomous Multi-Agent Systems:** Agent coordination protocols (`CNP`, `BDI`), `LangGraph` triage workflows, and reflection control evaluated on `tau-Bench`.
-- **Model Compression & Edge AI:** `QLoRA` distillation into sub-10B LLMs, synthetic data generation, and CPU-optimized `YOLO26` + `ONNX Runtime` pipelines.
-- **Agentic Engineering Workflow:** Daily development and automated verification with `Claude Code`, `GitHub Copilot`, and `GPT Codex`.
+<p align="center">
+  Building production <b>LLM inference pipelines</b>, <b>multi-agent security systems</b>, <b>RAG architectures</b>, and <b>edge computer vision</b>.<br>
+  M.Tech CSE @ SRM · BS Data Science @ IIT Madras · Previously built AI systems at SISA, Intel &amp; IOCL.
+</p>
 
 ---
 
-### Featured Systems & Research
+### Featured Projects
 
-| Project | What It Does | Key Stack | Proof / Metrics |
-| :--- | :--- | :--- | :--- |
-| [**SentryScan**](https://github.com/drgeekg/SentryScan) | Dual-product autonomous agentic SOC and cyber risk platform coordinating 8 specialized agents via CNP task auctions and BDI reasoning, with live topology dashboards and NIST/ISO 27001/SOC 2 PDF reports. | `FastAPI` `React 19` `WebSockets` `Python` | 8 agents, 164 automated tests |
-| [**AIoT Edge Surveillance**](https://github.com/drgeekg/aiot-edge-surveillance) | Edge-to-server computer vision anomaly detection pipeline with NMS-free YOLO26n (ONNX), dual-mode rule engine, async LangGraph triage, and HMAC-signed Telegram alerts. | `FastAPI` `YOLO26n` `ONNX` `LangGraph` `React` | ~97% bandwidth cut, 27.6 ms CPU (~36 FPS), 26 tests |
-| [**Domain LLM Distillation**](https://doi.org/10.1109/ICDSBS69077.2026.11634774) | Temporal RAG-to-distillation pipeline over 15,000+ Indian legal chunks; generated 10,000 synthetic QA pairs and QLoRA fine-tuned 4 sub-10B LLMs on a single 16GB T4 GPU. | `PyTorch` `QLoRA` `DeepSeek` `Qwen` `RAG` | 12 teacher-student pairs; IEEE Xplore |
-| **vMF-SABER** *(Ongoing)* | Von Mises-Fisher novelty detection to gate reflection depth in LLM agents, evaluated with deterministic grading and local vLLM serving. | `Python` `vLLM` `tau-Bench` | Active research |
-| [**IOC-GPT**](https://github.com/drgeekg/IOC-GPT) | 100% air-gapped on-premise conversational LLM assistant built during my IOCL internship for secure internal SOP and manual retrieval with zero cloud dependency. | `LLaMA 3.2` `Ollama` `Langflow` `Docker` `PostgreSQL` `FAISS` | 1,000+ SOPs indexed, 65% faster resolution |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/SentryScan"><b>SentryScan</b></a><br>
+      <sub>Autonomous Multi-Agent SOC &amp; Cyber Risk Platform</sub>
+      <br><br>
+      Coordinates <b>8 specialized agents</b> via Contract Net Protocol (CNP) auctions and BDI reasoning, with live topology dashboards and automated NIST / ISO 27001 / SOC 2 PDF reporting (164 automated tests).
+      <br><br>
+      <code>Python</code> <code>FastAPI</code> <code>React 19</code> <code>WebSockets</code> <code>Multi-Agent</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/aiot-edge-surveillance"><b>AIoT Edge Surveillance</b></a><br>
+      <sub>Edge-to-Server CV Anomaly Detection &amp; Triage</sub>
+      <br><br>
+      NMS-free <b>YOLO26n (ONNX)</b> running at <b>27.6 ms CPU (~36 FPS)</b> with a dual-mode rule engine, ~97% bandwidth reduction, async LangGraph triage, and HMAC-signed Telegram alerts.
+      <br><br>
+      <code>YOLO26n</code> <code>ONNX</code> <code>FastAPI</code> <code>LangGraph</code> <code>React</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/GuardPay"><b>GuardPay</b></a><br>
+      <sub>Real-Time AI Fraud Desk for Merchants · Razorpay AI Buildathon '26</sub>
+      <br><br>
+      Watches live Razorpay transaction streams to flag card testing, multi-BIN rotation, and bot bursts with <b>zero LLM latency on the detection path</b> and one-click reversible mitigations.
+      <br><br>
+      <code>Python</code> <code>Fraud Detection</code> <code>Streaming</code> <code>AI Risk</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/Security-Log-Analyser"><b>Security-Log-Analyser</b></a><br>
+      <sub>Hybrid NLP + Local Ollama Level-1 SOC Analyst</sub>
+      <br><br>
+      Pairs a deterministic NLP parser for instant attack metrics with a local <b>Ollama LLM</b> streaming real-time SOC incident summaries — 100% local with zero external data transfer.
+      <br><br>
+      <code>Python</code> <code>NLP</code> <code>Ollama</code> <code>SOC</code> <code>Streaming</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/IOC-GPT"><b>IOC-GPT</b></a><br>
+      <sub>Air-Gapped On-Premise Enterprise RAG Assistant</sub>
+      <br><br>
+      Zero-cloud conversational assistant indexing <b>1,000+ internal SOPs &amp; manuals</b> for secure on-premise retrieval, cutting query resolution time by 65%.
+      <br><br>
+      <code>LLaMA 3.2</code> <code>Ollama</code> <code>Langflow</code> <code>PostgreSQL</code> <code>FAISS</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/drgeekg/ADL_Project"><b>Real-Time Pose Estimation</b></a><br>
+      <sub>Modular Multi-Stream YOLOv8-Pose Pipeline</sub>
+      <br><br>
+      Threaded webcam, video, and RTSP ingestion with auto-reconnect, <b>YOLOv8-Pose</b> inference, IoU-based persistent person tracking, and COCO 17-keypoint skeleton rendering.
+      <br><br>
+      <code>Python</code> <code>YOLOv8-Pose</code> <code>OpenCV</code> <code>RTSP</code> <code>Tracking</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Industry Experience
+### Research & Publications
 
-- **AI/ML Intern, SISA Information Security** *(Jul 2025 – Aug 2026, Bengaluru)*
-  Built async FastAPI + Elasticsearch SOC shift handover summarization (**80% less manual prep** for a 15-person team), a real-time asyncio + Redis health-scoring agent (**60% fewer redundant queries**), and **3x higher LLM throughput** via vLLM async batching.
-- **Project Intern (Unnati), Intel Corporation** *(Feb 2025 – Apr 2025, Remote)*
-  Cut adaptive-feedback latency by **40%** with async FastAPI endpoints; benchmarked OpenAI and open-source models across quality, latency, and DSA accuracy.
-- **AI Development Intern, Indian Oil Corporation Limited** *(Dec 2024, Barauni)*
-  Architected an air-gapped Dockerized LLaMA 3.2 assistant and a PostgreSQL + FAISS RAG pipeline across **1,000+ SOPs** (**65% faster query resolution**).
-
----
-
-### Publications (ICDSBS 2026, NUS Singapore)
-
-1. **Ganesh R** (2026). *Distilling Domain Knowledge into Smaller LLMs using RAG-Assisted Fine-Tuning.* IEEE Xplore, Generative AI Track. [DOI: 10.1109/ICDSBS69077.2026.11634774](https://doi.org/10.1109/ICDSBS69077.2026.11634774)
-2. **Co-author** (2026). *Wheels of Burden: A Statistical Analysis of Economic Pressure, Mental Health, and Road Safety Risk Among Gig Economy Workers in India.* IEEE Xplore, Business Analytics Track. [DOI: 10.1109/ICDSBS69077.2026.11634657](https://doi.org/10.1109/ICDSBS69077.2026.11634657)
+| Work | Focus | Venue / Status |
+| :--- | :--- | :--- |
+| [**Domain LLM Distillation**](https://doi.org/10.1109/ICDSBS69077.2026.11634774) | Temporal RAG-to-distillation over 15k+ legal chunks; 10k synthetic QA pairs & QLoRA fine-tuning of 4 sub-10B LLMs on a single 16GB T4 GPU | IEEE Xplore · ICDSBS 2026 (NUS) |
+| **vMF-SABER** | Von Mises-Fisher novelty detection to gate reflection depth in LLM agents (`vLLM` + `tau-Bench`) | Ongoing Research |
+| [**Wheels of Burden**](https://doi.org/10.1109/ICDSBS69077.2026.11634657) | Statistical modeling of economic pressure, mental health, and road safety risk among gig economy workers in India | IEEE Xplore · ICDSBS 2026 (NUS) |
 
 ---
 
-### Technical Stack
+### Toolbox
 
-| Area | Tools & Technologies |
+| Area | Stack |
 | :--- | :--- |
-| **LLMs, RAG & Agents** | PyTorch, QLoRA, Knowledge Distillation, vLLM, Ollama, LangChain, LangGraph, tau-Bench |
-| **Backend & Systems** | Python, FastAPI, asyncio, WebSockets, SQL, PostgreSQL, Elasticsearch, Redis, Docker, React |
-| **Vector Search & CV** | FAISS, ChromaDB, YOLOv8, YOLO26, ONNX Runtime, OpenCV |
-| **Cloud & AI Tooling** | Oracle Cloud Infrastructure (GenAI Pro Certified), Git/GitHub (Foundations Certified), Claude Code, GPT Codex, GitHub Copilot |
-
----
-
-### Community & Leadership
-
-- **Joint Vice President, Team SRM Hackathon:** Co-lead organizing SRM Hackathon 10.0 and Semicolon; previously led a 6-member logistics team for Hackathon 9.0.
-- **LeaderBoard Member & Former Secretary, Qwiklabs Developer Club SRMIST:** Upskilled 500+ students in Google Cloud, AI/ML, and cloud computing; ran HackRush 1.0 (~150 participants).
+| **LLMs, RAG & Agents** | `PyTorch` `QLoRA` `vLLM` `Ollama` `LangChain` `LangGraph` `tau-Bench` |
+| **Backend & Data** | `Python` `FastAPI` `asyncio` `WebSockets` `PostgreSQL` `Elasticsearch` `Redis` `Docker` `React` |
+| **Vector Search & CV** | `FAISS` `ChromaDB` `YOLOv8` `YOLO26` `ONNX Runtime` `OpenCV` |
+| **Dev Workflow** | `Git` `GitHub` `Claude Code` `GPT Codex` `GitHub Copilot` |
